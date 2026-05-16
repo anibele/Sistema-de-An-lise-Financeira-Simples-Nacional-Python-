@@ -1,0 +1,2 @@
+# Sistema-de-An-lise-Financeira-Simples-Nacional-Python-
+Este projeto é uma aplicação em Python desenvolvida para automatizar a listagem de contas contábeis e o cálculo de indicadores financeiros estruturados. O sistema processa dados diretamente de uma aba específica do Excel ("Simples Nacional"), classifica as contas de forma sequencial e calcula resultados estratégicos através de fatiamento de blocos.
