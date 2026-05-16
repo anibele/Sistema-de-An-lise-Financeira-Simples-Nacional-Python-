@@ -29,17 +29,17 @@ Para que o programa funcione corretamente, os arquivos devem estar organizados d
 # Lógica de Decomposição Funcional
 O projeto foi desenvolvido utilizando decomposição funcional, onde cada função possui uma única responsabilidade:
 
-*carregar_e_classificar_dados
+* carregar_e_classificar_dados
 Realiza a leitura do Excel na aba correta, limpa valores inválidos, filtra apenas as colunas essenciais e aplica a classificação (receita, custo ou despesa) baseando-se estritamente no número de cada item.
 
-*calcular_e_mostrar_indicadores
+* calcular_e_mostrar_indicadores
 Aplica a lógica de fatiamento matemático de listas ([inicio:fim]) para isolar e somar cada bloco financeiro. Aproveita os sinais negativos originais do arquivo para deduzir custos/despesas e exibe na tela os resultados da Receita Líquida, Margem, Resultado Operacional e Rentabilidade.
 
-*mostrar_lista_contas
+* mostrar_lista_contas
 Exibe de forma limpa e organizada no terminal a listagem de todas as contas processadas com:
-- nome da conta
-- classificação atribuída
-- valor monetário formatado
+  - nome da conta
+  - classificação atribuída
+  - valor monetário formatado
 
 # menu
 Controla a navegação principal do sistema utilizando um menu interativo no terminal.
@@ -57,5 +57,18 @@ valor da Margem de Contribuição
 valor do Resultado Operacional
 porcentagem de Rentabilidade do negócio
 
-Opção 3 — Sair
+- Opção 3 — Sair
 Encerra a execução do sistema.
+
+# Imagens do projeto
+## Menu Principal
+![Menu](./prints%20do%20projeto/1.png)
+
+## Mostrar Classificação e Valores (Opção 1)
+![Classificação](./prints%20do%20projeto/2.png)
+
+## Calcular Indicadores Financeiros (Opção 2)
+![Indicadores](./prints%20do%20projeto/3.png)
+
+## Arquivo xlsx / Excel Base
+![Base](./prints%20do%20projeto/4.png)
